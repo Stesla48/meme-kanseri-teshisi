@@ -1,0 +1,86 @@
+{
+  "n_samples": 569,
+  "n_features": 30,
+  "n_benign": 357,
+  "n_malignant": 212,
+  "n_missing": 0,
+  "train_size": 455,
+  "test_size": 114,
+  "test_benign": 72,
+  "test_malignant": 42,
+  "best_model": "Random Forest",
+  "results": [
+    {
+      "Model": "Logistic Regression",
+      "CV F1": 0.9640480895915677,
+      "Accuracy": 0.9649122807017544,
+      "Precision": 0.975,
+      "Recall": 0.9285714285714286,
+      "F1": 0.9512195121951219,
+      "TN": 71,
+      "FP": 1,
+      "FN": 3,
+      "TP": 39
+    },
+    {
+      "Model": "Random Forest",
+      "CV F1": 0.9519447457150247,
+      "Accuracy": 0.9736842105263158,
+      "Precision": 1.0,
+      "Recall": 0.9285714285714286,
+      "F1": 0.9629629629629629,
+      "TN": 72,
+      "FP": 0,
+      "FN": 3,
+      "TP": 39
+    }
+  ],
+  "errors": [
+    {
+      "index": 73,
+      "gercek": "Kötü huylu",
+      "tahmin": "İyi huylu",
+      "olasilik_kotu_huylu": 0.1,
+      "mean radius": 13.8,
+      "mean texture": 15.79,
+      "mean area": 584.1,
+      "mean concave points": 0.05069,
+      "worst radius": 16.57,
+      "worst concave points": 0.1383
+    },
+    {
+      "index": 86,
+      "gercek": "Kötü huylu",
+      "tahmin": "İyi huylu",
+      "olasilik_kotu_huylu": 0.27,
+      "mean radius": 14.48,
+      "mean texture": 21.46,
+      "mean area": 648.2,
+      "mean concave points": 0.04938,
+      "worst radius": 16.21,
+      "worst concave points": 0.1225
+    },
+    {
+      "index": 385,
+      "gercek": "Kötü huylu",
+      "tahmin": "İyi huylu",
+      "olasilik_kotu_huylu": 0.19,
+      "mean radius": 14.6,
+      "mean texture": 23.29,
+      "mean area": 664.7,
+      "mean concave points": 0.05271,
+      "worst radius": 15.79,
+      "worst concave points": 0.1359
+    }
+  ],
+  "rf_importance": {
+    "worst area": 0.15141178062774366,
+    "worst concave points": 0.1264971490284149,
+    "worst radius": 0.09347497700174444,
+    "worst perimeter": 0.08364244520074786,
+    "mean concave points": 0.08108184958369845,
+    "mean perimeter": 0.07712555094850788,
+    "mean radius": 0.061989795802096695,
+    "mean concavity": 0.05081779249703515
+  }
+}

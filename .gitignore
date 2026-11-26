@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+*.log
+rapor_olustur.py
+make_notebook.py
+*.docx
+*.pdf
+Hoca_Sorarsa_Aciklama.md
+Hoca_Sorarsa_Aciklama.pdf
+hoca_pdf.py
+Kod_Aciklamasi.md
